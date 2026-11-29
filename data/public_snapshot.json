@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:05:42.232152+00:00",
+  "generated_at": "2026-11-29T07:56:24.334303+00:00",
   "season": 2026,
   "current_round": 22,
   "races": [
@@ -6219,7 +6219,7 @@
           "p_podium": 0.4289,
           "p_points_finish": 0.8279,
           "p_dnf": 0.1507,
-          "expected_position": 6.6398,
+          "expected_position": 6.6389,
           "expected_points": 11.733,
           "actual_position": null,
           "actual_dnf": null
@@ -6232,7 +6232,7 @@
           "p_podium": 0.401,
           "p_points_finish": 0.7957,
           "p_dnf": 0.1787,
-          "expected_position": 7.2488,
+          "expected_position": 7.2478,
           "expected_points": 11.0395,
           "actual_position": null,
           "actual_dnf": null
@@ -6245,7 +6245,7 @@
           "p_podium": 0.3776,
           "p_points_finish": 0.822,
           "p_dnf": 0.1465,
-          "expected_position": 6.9259,
+          "expected_position": 6.9229,
           "expected_points": 10.9072,
           "actual_position": null,
           "actual_dnf": null
@@ -6258,7 +6258,7 @@
           "p_podium": 0.3551,
           "p_points_finish": 0.8075,
           "p_dnf": 0.1518,
-          "expected_position": 7.2159,
+          "expected_position": 7.2156,
           "expected_points": 10.3936,
           "actual_position": null,
           "actual_dnf": null
@@ -6271,7 +6271,7 @@
           "p_podium": 0.1854,
           "p_points_finish": 0.6584,
           "p_dnf": 0.1751,
-          "expected_position": 9.5065,
+          "expected_position": 9.5095,
           "expected_points": 6.5913,
           "actual_position": null,
           "actual_dnf": null
@@ -6284,7 +6284,7 @@
           "p_podium": 0.1726,
           "p_points_finish": 0.6379,
           "p_dnf": 0.1545,
-          "expected_position": 9.6079,
+          "expected_position": 9.6117,
           "expected_points": 6.1882,
           "actual_position": null,
           "actual_dnf": null
@@ -6297,7 +6297,7 @@
           "p_podium": 0.1548,
           "p_points_finish": 0.6096,
           "p_dnf": 0.1441,
-          "expected_position": 9.8336,
+          "expected_position": 9.8426,
           "expected_points": 5.7112,
           "actual_position": null,
           "actual_dnf": null
@@ -6310,7 +6310,7 @@
           "p_podium": 0.1322,
           "p_points_finish": 0.5644,
           "p_dnf": 0.1511,
-          "expected_position": 10.4113,
+          "expected_position": 10.4115,
           "expected_points": 5.0442,
           "actual_position": null,
           "actual_dnf": null
@@ -6323,7 +6323,7 @@
           "p_podium": 0.1122,
           "p_points_finish": 0.4901,
           "p_dnf": 0.2046,
-          "expected_position": 11.498,
+          "expected_position": 11.5057,
           "expected_points": 4.3032,
           "actual_position": null,
           "actual_dnf": null
@@ -6336,7 +6336,7 @@
           "p_podium": 0.0738,
           "p_points_finish": 0.3832,
           "p_dnf": 0.0675,
-          "expected_position": 12.0122,
+          "expected_position": 12.0126,
           "expected_points": 3.0511,
           "actual_position": null,
           "actual_dnf": null
@@ -6349,7 +6349,7 @@
           "p_podium": 0.0748,
           "p_points_finish": 0.4139,
           "p_dnf": 0.0659,
-          "expected_position": 11.6477,
+          "expected_position": 11.6582,
           "expected_points": 3.2055,
           "actual_position": null,
           "actual_dnf": null
@@ -6362,7 +6362,7 @@
           "p_podium": 0.0675,
           "p_points_finish": 0.3485,
           "p_dnf": 0.1925,
-          "expected_position": 13.0737,
+          "expected_position": 13.0716,
           "expected_points": 2.7761,
           "actual_position": null,
           "actual_dnf": null
@@ -6375,7 +6375,7 @@
           "p_podium": 0.0645,
           "p_points_finish": 0.3441,
           "p_dnf": 0.1667,
-          "expected_position": 13.0121,
+          "expected_position": 13.0124,
           "expected_points": 2.7386,
           "actual_position": null,
           "actual_dnf": null
@@ -6388,7 +6388,7 @@
           "p_podium": 0.0593,
           "p_points_finish": 0.3265,
           "p_dnf": 0.2049,
-          "expected_position": 13.4313,
+          "expected_position": 13.4275,
           "expected_points": 2.5716,
           "actual_position": null,
           "actual_dnf": null
@@ -6401,7 +6401,7 @@
           "p_podium": 0.047,
           "p_points_finish": 0.2621,
           "p_dnf": 0.076,
-          "expected_position": 13.7535,
+          "expected_position": 13.7508,
           "expected_points": 2.0209,
           "actual_position": null,
           "actual_dnf": null
@@ -6414,7 +6414,7 @@
           "p_podium": 0.042,
           "p_points_finish": 0.234,
           "p_dnf": 0.1821,
-          "expected_position": 14.6474,
+          "expected_position": 14.6457,
           "expected_points": 1.7616,
           "actual_position": null,
           "actual_dnf": null
@@ -6427,7 +6427,7 @@
           "p_podium": 0.0419,
           "p_points_finish": 0.2333,
           "p_dnf": 0.21,
-          "expected_position": 14.7647,
+          "expected_position": 14.7603,
           "expected_points": 1.7577,
           "actual_position": null,
           "actual_dnf": null
@@ -6440,7 +6440,7 @@
           "p_podium": 0.0447,
           "p_points_finish": 0.2479,
           "p_dnf": 0.0816,
-          "expected_position": 14.0474,
+          "expected_position": 14.0332,
           "expected_points": 1.8829,
           "actual_position": null,
           "actual_dnf": null
@@ -6453,7 +6453,7 @@
           "p_podium": 0.0478,
           "p_points_finish": 0.2702,
           "p_dnf": 0.1775,
-          "expected_position": 14.0992,
+          "expected_position": 14.0927,
           "expected_points": 2.0317,
           "actual_position": null,
           "actual_dnf": null
@@ -6466,7 +6466,7 @@
           "p_podium": 0.0341,
           "p_points_finish": 0.2082,
           "p_dnf": 0.2018,
-          "expected_position": 15.1529,
+          "expected_position": 15.1464,
           "expected_points": 1.5392,
           "actual_position": null,
           "actual_dnf": null
@@ -6479,7 +6479,7 @@
           "p_podium": 0.0329,
           "p_points_finish": 0.2015,
           "p_dnf": 0.2048,
-          "expected_position": 15.3265,
+          "expected_position": 15.328,
           "expected_points": 1.4721,
           "actual_position": null,
           "actual_dnf": null
@@ -6492,7 +6492,7 @@
           "p_podium": 0.0246,
           "p_points_finish": 0.1581,
           "p_dnf": 0.2117,
-          "expected_position": 16.0819,
+          "expected_position": 16.0805,
           "expected_points": 1.1429,
           "actual_position": null,
           "actual_dnf": null
@@ -6505,7 +6505,7 @@
           "p_podium": 0.0253,
           "p_points_finish": 0.155,
           "p_dnf": 0.1987,
-          "expected_position": 16.0618,
+          "expected_position": 16.0739,
           "expected_points": 1.1367,
           "actual_position": null,
           "actual_dnf": null
@@ -17112,7 +17112,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 5.2857,
-            "actual_position": null,
+            "actual_position": 6,
             "actual_dnf": null
           },
           {
@@ -17126,7 +17126,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 5.6214,
-            "actual_position": null,
+            "actual_position": 2,
             "actual_dnf": null
           },
           {
@@ -17140,7 +17140,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 6.0968,
-            "actual_position": null,
+            "actual_position": 3,
             "actual_dnf": null
           },
           {
@@ -17154,7 +17154,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 6.31,
-            "actual_position": null,
+            "actual_position": 7,
             "actual_dnf": null
           },
           {
@@ -17168,7 +17168,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 7.2837,
-            "actual_position": null,
+            "actual_position": 9,
             "actual_dnf": null
           },
           {
@@ -17182,7 +17182,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 7.3544,
-            "actual_position": null,
+            "actual_position": 1,
             "actual_dnf": null
           },
           {
@@ -17196,7 +17196,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 8.2995,
-            "actual_position": null,
+            "actual_position": 5,
             "actual_dnf": null
           },
           {
@@ -17210,7 +17210,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 8.5426,
-            "actual_position": null,
+            "actual_position": 4,
             "actual_dnf": null
           },
           {
@@ -17224,7 +17224,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 11.6654,
-            "actual_position": null,
+            "actual_position": 10,
             "actual_dnf": null
           },
           {
@@ -17238,7 +17238,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 12.3293,
-            "actual_position": null,
+            "actual_position": 8,
             "actual_dnf": null
           },
           {
@@ -17266,7 +17266,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 13.4162,
-            "actual_position": null,
+            "actual_position": 14,
             "actual_dnf": null
           },
           {
@@ -17280,7 +17280,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 13.163,
-            "actual_position": null,
+            "actual_position": 12,
             "actual_dnf": null
           },
           {
@@ -17308,7 +17308,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 13.8275,
-            "actual_position": null,
+            "actual_position": 16,
             "actual_dnf": null
           },
           {
@@ -17322,7 +17322,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 13.8681,
-            "actual_position": null,
+            "actual_position": 17,
             "actual_dnf": null
           },
           {
@@ -17336,7 +17336,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 14.4996,
-            "actual_position": null,
+            "actual_position": 11,
             "actual_dnf": null
           },
           {
@@ -17350,7 +17350,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 14.0601,
-            "actual_position": null,
+            "actual_position": 13,
             "actual_dnf": null
           },
           {
@@ -17364,7 +17364,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 15.4138,
-            "actual_position": null,
+            "actual_position": 18,
             "actual_dnf": null
           },
           {
@@ -17378,7 +17378,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 16.8119,
-            "actual_position": null,
+            "actual_position": 19,
             "actual_dnf": null
           },
           {
@@ -17392,7 +17392,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 18.7653,
-            "actual_position": null,
+            "actual_position": 20,
             "actual_dnf": null
           },
           {
@@ -17406,7 +17406,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 18.2844,
-            "actual_position": null,
+            "actual_position": 21,
             "actual_dnf": null
           },
           {
@@ -17420,7 +17420,7 @@
             "p_points_finish": null,
             "p_dnf": null,
             "expected_position": 18.626,
-            "actual_position": null,
+            "actual_position": 22,
             "actual_dnf": null
           }
         ],
