@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:52:25.540093+00:00",
+  "generated_at": "2026-11-30T08:57:51.975178+00:00",
   "season": 2026,
   "current_round": 23,
   "races": [
@@ -6221,8 +6221,8 @@
           "p_dnf": 0.1552,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 4,
+          "actual_dnf": false
         },
         {
           "driver_id": "antonelli",
@@ -6234,8 +6234,8 @@
           "p_dnf": 0.1518,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 1,
+          "actual_dnf": false
         },
         {
           "driver_id": "norris",
@@ -6247,8 +6247,8 @@
           "p_dnf": 0.1493,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 5,
+          "actual_dnf": false
         },
         {
           "driver_id": "russell",
@@ -6260,8 +6260,8 @@
           "p_dnf": 0.1502,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 2,
+          "actual_dnf": false
         },
         {
           "driver_id": "leclerc",
@@ -6273,8 +6273,8 @@
           "p_dnf": 0.1471,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 7,
+          "actual_dnf": false
         },
         {
           "driver_id": "hamilton",
@@ -6286,8 +6286,8 @@
           "p_dnf": 0.1518,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 6,
+          "actual_dnf": false
         },
         {
           "driver_id": "hadjar",
@@ -6299,8 +6299,8 @@
           "p_dnf": 0.1511,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 8,
+          "actual_dnf": false
         },
         {
           "driver_id": "piastri",
@@ -6312,8 +6312,8 @@
           "p_dnf": 0.1506,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 3,
+          "actual_dnf": false
         },
         {
           "driver_id": "lawson",
@@ -6325,8 +6325,8 @@
           "p_dnf": 0.1721,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 9,
+          "actual_dnf": false
         },
         {
           "driver_id": "hulkenberg",
@@ -6338,8 +6338,8 @@
           "p_dnf": 0.0651,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 12,
+          "actual_dnf": false
         },
         {
           "driver_id": "bortoleto",
@@ -6351,8 +6351,8 @@
           "p_dnf": 0.0684,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 10,
+          "actual_dnf": false
         },
         {
           "driver_id": "gasly",
@@ -6364,8 +6364,8 @@
           "p_dnf": 0.176,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 14,
+          "actual_dnf": false
         },
         {
           "driver_id": "colapinto",
@@ -6377,8 +6377,8 @@
           "p_dnf": 0.167,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 13,
+          "actual_dnf": false
         },
         {
           "driver_id": "bottas",
@@ -6390,8 +6390,8 @@
           "p_dnf": 0.0801,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 19,
+          "actual_dnf": false
         },
         {
           "driver_id": "alonso",
@@ -6403,8 +6403,8 @@
           "p_dnf": 0.1921,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 20,
+          "actual_dnf": true
         },
         {
           "driver_id": "perez",
@@ -6416,8 +6416,8 @@
           "p_dnf": 0.0778,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 18,
+          "actual_dnf": false
         },
         {
           "driver_id": "sainz",
@@ -6429,8 +6429,8 @@
           "p_dnf": 0.1835,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 15,
+          "actual_dnf": false
         },
         {
           "driver_id": "ocon",
@@ -6468,8 +6468,8 @@
           "p_dnf": 0.1822,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 17,
+          "actual_dnf": false
         },
         {
           "driver_id": "arvid_lindblad",
@@ -6481,8 +6481,8 @@
           "p_dnf": 0.1759,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 22,
+          "actual_dnf": true
         },
         {
           "driver_id": "bearman",
@@ -6494,8 +6494,8 @@
           "p_dnf": 0.1941,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 11,
+          "actual_dnf": false
         },
         {
           "driver_id": "stroll",
@@ -6507,8 +6507,8 @@
           "p_dnf": 0.2294,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 21,
+          "actual_dnf": true
         }
       ],
       "session_datetime": "2026-11-29T16:00:00Z",
@@ -6529,7 +6529,7 @@
           "p_podium": 0.5942,
           "p_points_finish": 0.8444,
           "p_dnf": 0.1523,
-          "expected_position": 5.6691,
+          "expected_position": 5.6733,
           "expected_points": 14.4333,
           "actual_position": null,
           "actual_dnf": null
@@ -6542,7 +6542,7 @@
           "p_podium": 0.4232,
           "p_points_finish": 0.8276,
           "p_dnf": 0.1507,
-          "expected_position": 6.6521,
+          "expected_position": 6.6554,
           "expected_points": 11.6221,
           "actual_position": null,
           "actual_dnf": null
@@ -6555,7 +6555,7 @@
           "p_podium": 0.2892,
           "p_points_finish": 0.7769,
           "p_dnf": 0.1467,
-          "expected_position": 7.7752,
+          "expected_position": 7.7701,
           "expected_points": 9.0995,
           "actual_position": null,
           "actual_dnf": null
@@ -6568,7 +6568,7 @@
           "p_podium": 0.2192,
           "p_points_finish": 0.7133,
           "p_dnf": 0.151,
-          "expected_position": 8.7281,
+          "expected_position": 8.7243,
           "expected_points": 7.4501,
           "actual_position": null,
           "actual_dnf": null
@@ -6581,7 +6581,7 @@
           "p_podium": 0.2127,
           "p_points_finish": 0.6888,
           "p_dnf": 0.1779,
-          "expected_position": 9.09,
+          "expected_position": 9.0983,
           "expected_points": 7.2796,
           "actual_position": null,
           "actual_dnf": null
@@ -6594,7 +6594,7 @@
           "p_podium": 0.1868,
           "p_points_finish": 0.6457,
           "p_dnf": 0.1774,
-          "expected_position": 9.6241,
+          "expected_position": 9.6156,
           "expected_points": 6.4942,
           "actual_position": null,
           "actual_dnf": null
@@ -6607,7 +6607,7 @@
           "p_podium": 0.1538,
           "p_points_finish": 0.6168,
           "p_dnf": 0.154,
-          "expected_position": 9.8725,
+          "expected_position": 9.8739,
           "expected_points": 5.7598,
           "actual_position": null,
           "actual_dnf": null
@@ -6620,7 +6620,7 @@
           "p_podium": 0.1456,
           "p_points_finish": 0.5992,
           "p_dnf": 0.1428,
-          "expected_position": 9.9767,
+          "expected_position": 9.9656,
           "expected_points": 5.4905,
           "actual_position": null,
           "actual_dnf": null
@@ -6633,7 +6633,7 @@
           "p_podium": 0.0833,
           "p_points_finish": 0.4358,
           "p_dnf": 0.0663,
-          "expected_position": 11.4192,
+          "expected_position": 11.4193,
           "expected_points": 3.4618,
           "actual_position": null,
           "actual_dnf": null
@@ -6646,7 +6646,7 @@
           "p_podium": 0.0685,
           "p_points_finish": 0.3705,
           "p_dnf": 0.2043,
-          "expected_position": 12.9053,
+          "expected_position": 12.9027,
           "expected_points": 3.0029,
           "actual_position": null,
           "actual_dnf": null
@@ -6659,7 +6659,7 @@
           "p_podium": 0.0723,
           "p_points_finish": 0.3914,
           "p_dnf": 0.068,
-          "expected_position": 11.9569,
+          "expected_position": 11.9677,
           "expected_points": 3.1102,
           "actual_position": null,
           "actual_dnf": null
@@ -6672,7 +6672,7 @@
           "p_podium": 0.0711,
           "p_points_finish": 0.3668,
           "p_dnf": 0.2034,
-          "expected_position": 12.94,
+          "expected_position": 12.9487,
           "expected_points": 2.9832,
           "actual_position": null,
           "actual_dnf": null
@@ -6685,7 +6685,7 @@
           "p_podium": 0.068,
           "p_points_finish": 0.355,
           "p_dnf": 0.1926,
-          "expected_position": 13.041,
+          "expected_position": 13.0349,
           "expected_points": 2.8294,
           "actual_position": null,
           "actual_dnf": null
@@ -6698,7 +6698,7 @@
           "p_podium": 0.0563,
           "p_points_finish": 0.3012,
           "p_dnf": 0.0771,
-          "expected_position": 13.23,
+          "expected_position": 13.2231,
           "expected_points": 2.3676,
           "actual_position": null,
           "actual_dnf": null
@@ -6711,7 +6711,7 @@
           "p_podium": 0.0563,
           "p_points_finish": 0.311,
           "p_dnf": 0.1697,
-          "expected_position": 13.4746,
+          "expected_position": 13.4715,
           "expected_points": 2.4375,
           "actual_position": null,
           "actual_dnf": null
@@ -6724,7 +6724,7 @@
           "p_podium": 0.0448,
           "p_points_finish": 0.2472,
           "p_dnf": 0.2082,
-          "expected_position": 14.5832,
+          "expected_position": 14.5841,
           "expected_points": 1.9027,
           "actual_position": null,
           "actual_dnf": null
@@ -6737,7 +6737,7 @@
           "p_podium": 0.0472,
           "p_points_finish": 0.2712,
           "p_dnf": 0.0765,
-          "expected_position": 13.6862,
+          "expected_position": 13.6865,
           "expected_points": 2.0542,
           "actual_position": null,
           "actual_dnf": null
@@ -6750,7 +6750,7 @@
           "p_podium": 0.042,
           "p_points_finish": 0.2484,
           "p_dnf": 0.1821,
-          "expected_position": 14.4945,
+          "expected_position": 14.4862,
           "expected_points": 1.8522,
           "actual_position": null,
           "actual_dnf": null
@@ -6763,7 +6763,7 @@
           "p_podium": 0.036,
           "p_points_finish": 0.2072,
           "p_dnf": 0.2121,
-          "expected_position": 15.2927,
+          "expected_position": 15.3008,
           "expected_points": 1.5638,
           "actual_position": null,
           "actual_dnf": null
@@ -6776,7 +6776,7 @@
           "p_podium": 0.0369,
           "p_points_finish": 0.2254,
           "p_dnf": 0.1778,
-          "expected_position": 14.8282,
+          "expected_position": 14.8262,
           "expected_points": 1.6668,
           "actual_position": null,
           "actual_dnf": null
@@ -6789,7 +6789,7 @@
           "p_podium": 0.0355,
           "p_points_finish": 0.2133,
           "p_dnf": 0.2022,
-          "expected_position": 15.1229,
+          "expected_position": 15.1275,
           "expected_points": 1.5872,
           "actual_position": null,
           "actual_dnf": null
@@ -6802,7 +6802,7 @@
           "p_podium": 0.0338,
           "p_points_finish": 0.1952,
           "p_dnf": 0.2015,
-          "expected_position": 15.3672,
+          "expected_position": 15.3661,
           "expected_points": 1.4873,
           "actual_position": null,
           "actual_dnf": null
@@ -6815,7 +6815,7 @@
           "p_podium": 0.0233,
           "p_points_finish": 0.1477,
           "p_dnf": 0.1969,
-          "expected_position": 16.2703,
+          "expected_position": 16.2782,
           "expected_points": 1.0641,
           "actual_position": null,
           "actual_dnf": null
