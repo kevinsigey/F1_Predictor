@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:07:44.697241+00:00",
+  "generated_at": "2026-12-06T20:54:41.739792+00:00",
   "season": 2026,
   "current_round": 23,
   "races": [
@@ -208,7 +208,7 @@
       "circuit_name": "Yas Marina Circuit",
       "race_datetime": "2026-12-06T13:00:00+00:00",
       "is_sprint_weekend": false,
-      "completed": false
+      "completed": true
     }
   ],
   "predictions": {
@@ -6519,7 +6519,7 @@
       "round": 23,
       "race_name": "Abu Dhabi Grand Prix",
       "tier": "post_qualifying",
-      "source": "live",
+      "source": "tracked",
       "predictions": [
         {
           "driver_id": "antonelli",
@@ -6529,8 +6529,8 @@
           "p_podium": 0.8215,
           "p_points_finish": 0.8795,
           "p_dnf": 0.1205,
-          "expected_position": 4.0598,
-          "expected_points": 18.6721,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6542,8 +6542,8 @@
           "p_podium": 0.7795,
           "p_points_finish": 0.8417,
           "p_dnf": 0.1448,
-          "expected_position": 7.1158,
-          "expected_points": 9.9439,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6555,8 +6555,8 @@
           "p_podium": 0.5254,
           "p_points_finish": 0.8837,
           "p_dnf": 0.1155,
-          "expected_position": 5.384,
-          "expected_points": 13.486,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6568,8 +6568,8 @@
           "p_podium": 0.301,
           "p_points_finish": 0.8567,
           "p_dnf": 0.1393,
-          "expected_position": 6.5579,
-          "expected_points": 11.0773,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6581,8 +6581,8 @@
           "p_podium": 0.1985,
           "p_points_finish": 0.8632,
           "p_dnf": 0.1206,
-          "expected_position": 6.7956,
-          "expected_points": 10.0424,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6594,8 +6594,8 @@
           "p_podium": 0.1021,
           "p_points_finish": 0.7709,
           "p_dnf": 0.1163,
-          "expected_position": 8.5229,
-          "expected_points": 6.5183,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6607,8 +6607,8 @@
           "p_podium": 0.0796,
           "p_points_finish": 0.7496,
           "p_dnf": 0.1207,
-          "expected_position": 8.8207,
-          "expected_points": 6.1227,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6620,8 +6620,8 @@
           "p_podium": 0.0528,
           "p_points_finish": 0.6909,
           "p_dnf": 0.1264,
-          "expected_position": 9.4053,
-          "expected_points": 5.3491,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6633,8 +6633,8 @@
           "p_podium": 0.0216,
           "p_points_finish": 0.4594,
           "p_dnf": 0.0584,
-          "expected_position": 11.2041,
-          "expected_points": 2.797,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6646,8 +6646,8 @@
           "p_podium": 0.0172,
           "p_points_finish": 0.3038,
           "p_dnf": 0.1703,
-          "expected_position": 13.5175,
-          "expected_points": 1.7772,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6659,8 +6659,8 @@
           "p_podium": 0.0159,
           "p_points_finish": 0.2648,
           "p_dnf": 0.182,
-          "expected_position": 14.11,
-          "expected_points": 1.5032,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6672,8 +6672,8 @@
           "p_podium": 0.0184,
           "p_points_finish": 0.2431,
           "p_dnf": 0.1685,
-          "expected_position": 14.3339,
-          "expected_points": 1.3522,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6685,8 +6685,8 @@
           "p_podium": 0.0098,
           "p_points_finish": 0.3624,
           "p_dnf": 0.06,
-          "expected_position": 12.3193,
-          "expected_points": 2.0743,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6698,8 +6698,8 @@
           "p_podium": 0.0116,
           "p_points_finish": 0.2902,
           "p_dnf": 0.1809,
-          "expected_position": 13.7925,
-          "expected_points": 1.6749,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6711,8 +6711,8 @@
           "p_podium": 0.0044,
           "p_points_finish": 0.1947,
           "p_dnf": 0.176,
-          "expected_position": 15.1224,
-          "expected_points": 1.0663,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6724,8 +6724,8 @@
           "p_podium": 0.0051,
           "p_points_finish": 0.1536,
           "p_dnf": 0.1152,
-          "expected_position": 15.5992,
-          "expected_points": 0.8496,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6737,8 +6737,8 @@
           "p_podium": 0.0036,
           "p_points_finish": 0.1737,
           "p_dnf": 0.1783,
-          "expected_position": 15.5291,
-          "expected_points": 0.9661,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6750,8 +6750,8 @@
           "p_podium": 0.0078,
           "p_points_finish": 0.1828,
           "p_dnf": 0.1818,
-          "expected_position": 15.3894,
-          "expected_points": 0.9996,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6763,8 +6763,8 @@
           "p_podium": 0.009,
           "p_points_finish": 0.2565,
           "p_dnf": 0.167,
-          "expected_position": 14.1703,
-          "expected_points": 1.5107,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6776,8 +6776,8 @@
           "p_podium": 0.0041,
           "p_points_finish": 0.1564,
           "p_dnf": 0.1112,
-          "expected_position": 15.5827,
-          "expected_points": 0.8737,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6789,8 +6789,8 @@
           "p_podium": 0.0034,
           "p_points_finish": 0.1671,
           "p_dnf": 0.1833,
-          "expected_position": 15.6495,
-          "expected_points": 0.926,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6802,8 +6802,8 @@
           "p_podium": 0.0039,
           "p_points_finish": 0.0912,
           "p_dnf": 0.1838,
-          "expected_position": 17.2871,
-          "expected_points": 0.4961,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         },
@@ -6815,27 +6815,14 @@
           "p_podium": 0.0038,
           "p_points_finish": 0.1641,
           "p_dnf": 0.199,
-          "expected_position": 15.731,
-          "expected_points": 0.9213,
+          "expected_position": null,
+          "expected_points": null,
           "actual_position": null,
           "actual_dnf": null
         }
       ],
       "session_datetime": "2026-12-06T13:00:00Z",
-      "history": {
-        "complete": true,
-        "seasons_requested": [
-          2026,
-          2025,
-          2024
-        ],
-        "seasons_loaded": [
-          2026,
-          2025,
-          2024
-        ],
-        "missing_seasons": []
-      }
+      "history": null
     }
   },
   "session_predictions": {
@@ -18074,253 +18061,253 @@
   "championship": {
     "drivers": {
       "season": 2026,
-      "as_of_round": 22,
+      "as_of_round": 23,
       "n_trials": 2000,
       "standings": [
         {
           "entity_id": "antonelli",
           "win_prob": 1.0,
           "top3_prob": 1.0,
-          "expected_final_points": 281.8845,
+          "expected_final_points": 267.0,
           "expected_final_rank": 1.0
         },
         {
           "entity_id": "russell",
           "win_prob": 0.0,
           "top3_prob": 1.0,
-          "expected_final_points": 210.112,
-          "expected_final_rank": 2.129
+          "expected_final_points": 201.0,
+          "expected_final_rank": 2.0
         },
         {
           "entity_id": "hamilton",
           "win_prob": 0.0,
-          "top3_prob": 0.968,
-          "expected_final_points": 198.7055,
-          "expected_final_rank": 2.903
+          "top3_prob": 1.0,
+          "expected_final_points": 191.0,
+          "expected_final_rank": 3.0
         },
         {
           "entity_id": "norris",
           "win_prob": 0.0,
-          "top3_prob": 0.032,
-          "expected_final_points": 178.325,
-          "expected_final_rank": 4.029
+          "top3_prob": 0.0,
+          "expected_final_points": 171.0,
+          "expected_final_rank": 4.0
         },
         {
           "entity_id": "leclerc",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 162.3855,
-          "expected_final_rank": 4.939
+          "expected_final_points": 155.0,
+          "expected_final_rank": 5.0
         },
         {
           "entity_id": "max_verstappen",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 140.01,
-          "expected_final_rank": 6.111
+          "expected_final_points": 127.0,
+          "expected_final_rank": 6.0
         },
         {
           "entity_id": "piastri",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 126.257,
-          "expected_final_rank": 6.889
+          "expected_final_points": 116.0,
+          "expected_final_rank": 7.0
         },
         {
           "entity_id": "hadjar",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 79.685,
-          "expected_final_rank": 8.011
+          "expected_final_points": 71.0,
+          "expected_final_rank": 8.0
         },
         {
           "entity_id": "lawson",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 53.672,
-          "expected_final_rank": 9.0715
+          "expected_final_points": 51.0,
+          "expected_final_rank": 9.0
         },
         {
           "entity_id": "gasly",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 43.8925,
-          "expected_final_rank": 9.9725
+          "expected_final_points": 41.0,
+          "expected_final_rank": 10.0
         },
         {
           "entity_id": "arvid_lindblad",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 30.87,
-          "expected_final_rank": 11.116
+          "expected_final_points": 29.0,
+          "expected_final_rank": 11.0
         },
         {
           "entity_id": "colapinto",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 23.2805,
-          "expected_final_rank": 12.139
+          "expected_final_points": 21.0,
+          "expected_final_rank": 12.0
         },
         {
           "entity_id": "bearman",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 19.1415,
-          "expected_final_rank": 13.1045
+          "expected_final_points": 18.0,
+          "expected_final_rank": 13.0
         },
         {
           "entity_id": "bortoleto",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 12.524,
-          "expected_final_rank": 14.2565
+          "expected_final_points": 10.0,
+          "expected_final_rank": 14.0
         },
         {
           "entity_id": "hulkenberg",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 8.0225,
-          "expected_final_rank": 15.3815
+          "expected_final_points": 6.0,
+          "expected_final_rank": 15.0
         },
         {
           "entity_id": "sainz",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 7.009,
-          "expected_final_rank": 16.1715
+          "expected_final_points": 6.0,
+          "expected_final_rank": 16.0
         },
         {
           "entity_id": "albon",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 5.3325,
-          "expected_final_rank": 17.381
+          "expected_final_points": 5.0,
+          "expected_final_rank": 17.0
         },
         {
           "entity_id": "ocon",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 4.8185,
-          "expected_final_rank": 17.8645
+          "expected_final_points": 3.0,
+          "expected_final_rank": 18.0
         },
         {
           "entity_id": "alonso",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 3.3935,
-          "expected_final_rank": 19.0835
+          "expected_final_points": 3.0,
+          "expected_final_rank": 19.0
         },
         {
           "entity_id": "tsunoda",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 3.289,
-          "expected_final_rank": 19.1465
+          "expected_final_points": 1.0,
+          "expected_final_rank": 20.0
         },
         {
           "entity_id": "stroll",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 0.335,
-          "expected_final_rank": 20.9805
+          "expected_final_points": 0.0,
+          "expected_final_rank": 21.0
         },
         {
           "entity_id": "bottas",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 0.4375,
-          "expected_final_rank": 21.804
+          "expected_final_points": 0.0,
+          "expected_final_rank": 22.0
         },
         {
           "entity_id": "perez",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 0.6175,
-          "expected_final_rank": 22.516
+          "expected_final_points": 0.0,
+          "expected_final_rank": 23.0
         }
       ]
     },
     "constructors": {
       "season": 2026,
-      "as_of_round": 22,
+      "as_of_round": 23,
       "n_trials": 2000,
       "standings": [
         {
           "entity_id": "mercedes",
           "win_prob": 1.0,
           "top3_prob": 1.0,
-          "expected_final_points": 491.9965,
+          "expected_final_points": 468.0,
           "expected_final_rank": 1.0
         },
         {
           "entity_id": "aston_martin",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 3.7285,
-          "expected_final_rank": 10.055
+          "expected_final_points": 3.0,
+          "expected_final_rank": 10.0
         },
         {
           "entity_id": "alpine",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 67.173,
-          "expected_final_rank": 5.9205
+          "expected_final_points": 62.0,
+          "expected_final_rank": 6.0
         },
         {
           "entity_id": "audi",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 20.5465,
-          "expected_final_rank": 7.8185
+          "expected_final_points": 16.0,
+          "expected_final_rank": 8.0
         },
         {
           "entity_id": "cadillac",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 1.055,
-          "expected_final_rank": 10.86
+          "expected_final_points": 0.0,
+          "expected_final_rank": 11.0
         },
         {
           "entity_id": "haas",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 23.96,
-          "expected_final_rank": 7.3205
+          "expected_final_points": 21.0,
+          "expected_final_rank": 7.0
         },
         {
           "entity_id": "ferrari",
           "win_prob": 0.0,
           "top3_prob": 1.0,
-          "expected_final_points": 361.091,
+          "expected_final_points": 346.0,
           "expected_final_rank": 2.0
         },
         {
           "entity_id": "mclaren",
           "win_prob": 0.0,
           "top3_prob": 1.0,
-          "expected_final_points": 304.582,
+          "expected_final_points": 287.0,
           "expected_final_rank": 3.0
         },
         {
           "entity_id": "rb",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 81.831,
-          "expected_final_rank": 5.0795
+          "expected_final_points": 75.0,
+          "expected_final_rank": 5.0
         },
         {
           "entity_id": "red_bull",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 225.695,
+          "expected_final_points": 204.0,
           "expected_final_rank": 4.0
         },
         {
           "entity_id": "williams",
           "win_prob": 0.0,
           "top3_prob": 0.0,
-          "expected_final_points": 12.3415,
-          "expected_final_rank": 8.946
+          "expected_final_points": 11.0,
+          "expected_final_rank": 9.0
         }
       ]
     }
