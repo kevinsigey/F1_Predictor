@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-11-30T21:35:34.436335+00:00",
+  "trained_at": "2026-12-07T22:02:05.038667+00:00",
   "seasons": [
     2019,
     2020,
@@ -12,7 +12,7 @@
   ],
   "last_race": {
     "season": 2026,
-    "round": 22
+    "round": 23
   },
   "feature_cols": [
     "elo_pre_race",
@@ -61,20 +61,20 @@
   },
   "grid_layer": {
     "enabled": true,
-    "temperature": 0.5664020115658455,
-    "grid_coef": 1.484022109171466,
+    "temperature": 0.5869080243941232,
+    "grid_coef": 1.4648220541955372,
     "tier": "post_qualifying",
     "fit_seasons": [
       2020,
       2026
     ],
-    "fit_races": 153
+    "fit_races": 154
   },
   "race_outcome_candidate_metrics": {
-    "elo_last_fold_log_loss": 0.14948180751985402,
-    "xgb_ranker_last_fold_log_loss": 0.10826995155659724,
-    "elo_mean_log_loss": 0.13560763683817142,
-    "xgb_ranker_mean_log_loss": 0.13001372645509787
+    "elo_last_fold_log_loss": 0.14737334525669915,
+    "xgb_ranker_last_fold_log_loss": 0.10715645952014705,
+    "elo_mean_log_loss": 0.13518594438554046,
+    "xgb_ranker_mean_log_loss": 0.12979102804780784
   },
   "walk_forward_folds": {
     "elo": [
@@ -104,9 +104,9 @@
       },
       {
         "val_season": 2026,
-        "n_races": 22,
-        "log_loss": 0.14948180751985402,
-        "brier": 0.041464410009182745
+        "n_races": 23,
+        "log_loss": 0.14737334525669915,
+        "brier": 0.040945801054018446
       }
     ],
     "xgb_ranker": [
@@ -136,9 +136,9 @@
       },
       {
         "val_season": 2026,
-        "n_races": 22,
-        "log_loss": 0.10826995155659724,
-        "brier": 0.031030778696051423
+        "n_races": 23,
+        "log_loss": 0.10715645952014705,
+        "brier": 0.03072566315327185
       }
     ]
   },
@@ -147,7 +147,7 @@
       "n_training_rows": 612
     },
     "qualifying": {
-      "n_training_rows": 3514
+      "n_training_rows": 3536
     },
     "sprint": {
       "n_training_rows": 612
