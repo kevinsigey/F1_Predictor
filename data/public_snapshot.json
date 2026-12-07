@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:54:41.739792+00:00",
+  "generated_at": "2026-12-07T08:54:04.091807+00:00",
   "season": 2026,
   "current_round": 23,
   "races": [
@@ -6531,8 +6531,8 @@
           "p_dnf": 0.1205,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 3,
+          "actual_dnf": false
         },
         {
           "driver_id": "hadjar",
@@ -6544,8 +6544,8 @@
           "p_dnf": 0.1448,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 8,
+          "actual_dnf": false
         },
         {
           "driver_id": "russell",
@@ -6557,8 +6557,8 @@
           "p_dnf": 0.1155,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 5,
+          "actual_dnf": false
         },
         {
           "driver_id": "max_verstappen",
@@ -6570,8 +6570,8 @@
           "p_dnf": 0.1393,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 1,
+          "actual_dnf": false
         },
         {
           "driver_id": "piastri",
@@ -6583,8 +6583,8 @@
           "p_dnf": 0.1206,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 2,
+          "actual_dnf": false
         },
         {
           "driver_id": "hamilton",
@@ -6596,8 +6596,8 @@
           "p_dnf": 0.1163,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 6,
+          "actual_dnf": false
         },
         {
           "driver_id": "norris",
@@ -6609,8 +6609,8 @@
           "p_dnf": 0.1207,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 4,
+          "actual_dnf": false
         },
         {
           "driver_id": "leclerc",
@@ -6622,8 +6622,8 @@
           "p_dnf": 0.1264,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 7,
+          "actual_dnf": false
         },
         {
           "driver_id": "hulkenberg",
@@ -6635,8 +6635,8 @@
           "p_dnf": 0.0584,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 12,
+          "actual_dnf": false
         },
         {
           "driver_id": "lawson",
@@ -6648,8 +6648,8 @@
           "p_dnf": 0.1703,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 13,
+          "actual_dnf": false
         },
         {
           "driver_id": "gasly",
@@ -6661,8 +6661,8 @@
           "p_dnf": 0.182,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 9,
+          "actual_dnf": false
         },
         {
           "driver_id": "arvid_lindblad",
@@ -6674,8 +6674,8 @@
           "p_dnf": 0.1685,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 22,
+          "actual_dnf": true
         },
         {
           "driver_id": "bortoleto",
@@ -6687,8 +6687,8 @@
           "p_dnf": 0.06,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 20,
+          "actual_dnf": true
         },
         {
           "driver_id": "colapinto",
@@ -6700,8 +6700,8 @@
           "p_dnf": 0.1809,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 11,
+          "actual_dnf": false
         },
         {
           "driver_id": "alonso",
@@ -6713,8 +6713,8 @@
           "p_dnf": 0.176,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 16,
+          "actual_dnf": false
         },
         {
           "driver_id": "perez",
@@ -6726,8 +6726,8 @@
           "p_dnf": 0.1152,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 19,
+          "actual_dnf": false
         },
         {
           "driver_id": "ocon",
@@ -6752,8 +6752,8 @@
           "p_dnf": 0.1818,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 14,
+          "actual_dnf": false
         },
         {
           "driver_id": "bearman",
@@ -6765,8 +6765,8 @@
           "p_dnf": 0.167,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 10,
+          "actual_dnf": false
         },
         {
           "driver_id": "bottas",
@@ -6778,8 +6778,8 @@
           "p_dnf": 0.1112,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 21,
+          "actual_dnf": true
         },
         {
           "driver_id": "tsunoda",
@@ -6804,8 +6804,8 @@
           "p_dnf": 0.1838,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 17,
+          "actual_dnf": false
         },
         {
           "driver_id": "stroll",
@@ -6817,8 +6817,8 @@
           "p_dnf": 0.199,
           "expected_position": null,
           "expected_points": null,
-          "actual_position": null,
-          "actual_dnf": null
+          "actual_position": 18,
+          "actual_dnf": false
         }
       ],
       "session_datetime": "2026-12-06T13:00:00Z",
